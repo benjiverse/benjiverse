@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<title>IT-Starter-Spickzettel für Gründer – YellowBlue</title>
+<style>
+@font-face{font-family:'Barlow Condensed';font-weight:700;src:url(node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-700-normal.woff2)}
+@font-face{font-family:'Barlow Condensed';font-weight:800;src:url(node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-800-normal.woff2)}
+@font-face{font-family:'DM Sans';font-weight:400;src:url(node_modules/@fontsource/dm-sans/files/dm-sans-latin-400-normal.woff2)}
+@font-face{font-family:'DM Sans';font-weight:500;src:url(node_modules/@fontsource/dm-sans/files/dm-sans-latin-500-normal.woff2)}
+@font-face{font-family:'DM Sans';font-weight:600;src:url(node_modules/@fontsource/dm-sans/files/dm-sans-latin-600-normal.woff2)}
+@font-face{font-family:'DM Sans';font-weight:700;src:url(node_modules/@fontsource/dm-sans/files/dm-sans-latin-700-normal.woff2)}
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:210mm;height:297mm}
+body{background:#F5EFE8;color:#2B2B2B;font:400 8.6pt/1.38 'DM Sans',sans-serif;padding:10mm 13mm 8mm;display:flex;flex-direction:column;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+header{display:flex;justify-content:space-between;align-items:flex-start;gap:8mm}
+.logo{display:inline-flex;align-items:center;gap:6px}
+.logo span{font:800 15pt/1 'Barlow Condensed';letter-spacing:.02em;color:#0E7C78}
+.pill{display:inline-block;margin-left:10px;background:#D4F0EE;color:#0E7C78;font:600 7pt/1 'DM Sans';text-transform:uppercase;letter-spacing:.08em;padding:4px 8px;border-radius:999px;vertical-align:middle}
+h1{font:800 27pt/0.98 'Barlow Condensed';text-transform:uppercase;letter-spacing:.01em;color:#0E7C78;margin-top:4mm}
+h1 em{font-style:normal;color:#1AAEA6}
+.bar{width:40px;height:4px;background:#F9C21A;border-radius:2px;margin:3mm 0 2.5mm}
+.lead{font-size:10pt;max-width:120mm;color:#2B2B2B}
+.byte{width:36mm;flex:none;text-align:center}
+.byte img{width:32mm;height:32mm;object-fit:contain}
+.bubble{background:#FDFAF7;border:1.5px solid #D4F0EE;border-radius:10px;padding:5px 8px;font:600 7.6pt/1.3 'DM Sans';color:#0E7C78;margin-top:-2mm}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:2.6mm;margin-top:4mm}
+.card{background:#FDFAF7;border:1px solid #D4F0EE;border-radius:10px;padding:2.6mm 3.4mm 2.4mm;display:flex;gap:3mm;box-shadow:0 2px 8px rgba(26,174,166,.10)}
+.box{flex:none;width:5mm;height:5mm;border:1.6px solid #1AAEA6;border-radius:3px;margin-top:.6mm;background:#fff}
+.num{font:800 9pt/1 'Barlow Condensed';color:#D9A800;letter-spacing:.04em}
+h2{font:700 12.4pt/1.05 'Barlow Condensed';text-transform:uppercase;letter-spacing:.02em;color:#0E7C78;margin:.6mm 0 1.2mm}
+.card p{font-size:8.3pt}
+.card b{font-weight:600;color:#0E7C78}
+.how{margin-top:1.2mm;font-size:7.8pt;color:rgba(43,43,43,.78)}
+.how::before{content:'So geht’s: ';font-weight:700;color:#D9A800}
+.cta{margin-top:3.5mm;background:#0E7C78;color:#FDFAF7;border-radius:12px;padding:4mm 5mm;display:flex;justify-content:space-between;align-items:center;gap:6mm}
+.cta strong{font:800 13pt/1.05 'Barlow Condensed';text-transform:uppercase;letter-spacing:.02em;color:#FDFAF7;display:block}
+.cta .sub{font-size:8.2pt;color:#D4F0EE;margin-top:1mm}
+.cta .url{background:#F9C21A;color:#0E7C78;font:700 9pt/1 'DM Sans';padding:7px 11px;border-radius:8px;white-space:nowrap}
+footer{margin-top:3mm;font-size:6.8pt;color:rgba(43,43,43,.62);display:flex;justify-content:space-between;gap:6mm}
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <div class="logo">
+      <svg viewBox="0 0 100 100" width="24" height="24" aria-hidden="true"><defs><g id="p"><rect x="36" y="2" width="28" height="96" rx="14"/><rect x="36" y="2" width="28" height="96" rx="14" transform="rotate(60 50 50)"/><rect x="36" y="2" width="28" height="96" rx="14" transform="rotate(-60 50 50)"/></g><clipPath id="l"><rect width="50" height="100"/></clipPath><clipPath id="r"><rect x="50" width="50" height="100"/></clipPath></defs><use href="#p" fill="#1AAEA6" clip-path="url(#l)"/><use href="#p" fill="#F9C21A" clip-path="url(#r)"/></svg>
+      <span>YELLOWBLUE</span><em class="pill">IT verständlich erklärt</em>
+    </div>
+    <h1>IT-Starter-Spickzettel<br><em>für Gründer und kleine Firmen</em></h1>
+    <div class="bar"></div>
+    <p class="lead">Zehn Dinge, die vom ersten Tag an sitzen sollten. Jeder Punkt kostet höchstens einen Nachmittag und erspart dir später viel Ärger.</p>
+  </div>
+  <div class="byte">
+    <img src="byte-hero.png" alt="">
+    <p class="bubble">Ausdrucken, abhaken, fertig.</p>
+  </div>
+</header>
+
+<section class="grid">
+  <div class="card"><div class="box"></div><div><div class="num">01</div><h2>Eigene Domain und E-Mail</h2>
+    <p><b>info@deine-firma.de</b> statt Gmail wirkt seriös und bleibt deine, auch beim Anbieterwechsel.</p>
+    <p class="how">SPF, DKIM und DMARC einrichten, sonst landen deine Mails schneller im Spam.</p></div></div>
+
+  <div class="card"><div class="box"></div><div><div class="num">02</div><h2>Passwort-Manager fürs Team</h2>
+    <p>Ein langes, zufälliges Passwort pro Dienst. Merken musst du nur noch eins.</p>
+    <p class="how">Zugänge im Manager teilen statt per WhatsApp. Wer geht, verliert den Zugriff mit einem Klick.</p></div></div>
+
+  <div class="card"><div class="box"></div><div><div class="num">03</div><h2>Zwei-Faktor überall</h2>
+    <p>Für E-Mail, Bank, Cloud und Social Media. <b>E-Mail zuerst:</b> Wer dein Postfach hat, setzt alle anderen Passwörter zurück.</p>
+    <p class="how">Authenticator-App oder Passkey statt SMS-Code, wo es geht.</p></div></div>
+
+  <div class="card"><div class="box"></div><div><div class="num">04</div><h2>Backup nach 3-2-1</h2>
+    <p><b>3</b> Kopien deiner Daten, auf <b>2</b> verschiedenen Medien, <b>1</b> davon außer Haus oder in der Cloud.</p>
+    <p class="how">Einmal im Quartal eine Datei zurückholen. Ein nie getestetes Backup ist nur eine Hoffnung.</p></div></div>
+
+  <div class="card"><div class="box"></div><div><div class="num">05</div><h2>Geräte absichern</h2>
+    <p>Automatische Updates an, Bildschirmsperre nach wenigen Minuten, Festplatte verschlüsseln.</p>
+    <p class="how">Windows: BitLocker, Mac: FileVault. Zehn Minuten, die bei Diebstahl alle Kundendaten schützen.</p></div></div>
+
+  <div class="card"><div class="box"></div><div><div class="num">06</div><h2>Zugänge aufschreiben</h2>
+    <p>Wer hat Zugriff auf Domain, Hosting, Bank und Admin-Konten? Firmenkonten nie auf eine private Mail-Adresse.</p>
+    <p class="how">Liste mit Dienst, Anmelde-Mail und zuständiger Person. Passwörter nur in den Manager.</p></div></div>
+
+  <div class="card"><div class="box"></div><div><div class="num">07</div><h2>Website-Grundpflichten</h2>
+    <p>Impressum nach <b>§ 5 DDG</b> (das alte TMG gibt es seit Mai 2024 nicht mehr), Datenschutzerklärung und HTTPS.</p>
+    <p class="how">Steht noch „§ 5 TMG“ im Impressum: tauschen oder streichen. Im Zweifel IHK oder Anwalt fragen.</p></div></div>
+
+  <div class="card"><div class="box"></div><div><div class="num">08</div><h2>E-Rechnung empfangen können</h2>
+    <p>Seit 1.1.2025 müssen <b>alle Unternehmen</b> E-Rechnungen (XRechnung, ZUGFeRD) empfangen können, auch Kleinunternehmer. Ein PDF allein ist keine E-Rechnung.</p>
+    <p class="how">Buchhaltungs-Software prüfen. Ab wann du selbst E-Rechnungen schreiben musst, klärst du mit dem Steuerbüro.</p></div></div>
+
+  <div class="card"><div class="box"></div><div><div class="num">09</div><h2>Fake-Rechnungen erkennen</h2>
+    <p>Neue Bankverbindung per Mail, „dringend“, der Chef will eine Überweisung: klassische Maschen gegen Firmen.</p>
+    <p class="how">Bankdaten-Änderungen über eine bekannte Nummer gegenprüfen, nie über die aus der Mail.</p></div></div>
+
+  <div class="card"><div class="box"></div><div><div class="num">10</div><h2>KI mit klaren Regeln</h2>
+    <p>KI spart Zeit bei Texten und Angeboten. Aber keine Kunden- oder Personaldaten in kostenlose KI-Tools.</p>
+    <p class="how">Ein Tool, ein Firmenkonto, drei Regeln: was rein darf, was nicht, wer prüft.</p></div></div>
+</section>
+
+<div class="cta">
+  <div><strong>Website, kleine App oder IT-Start mit Plan?</strong>
+  <p class="sub">Ben von YellowBlue baut schlanke Websites und kleine Apps und hilft beim IT-Start. Verständlich und ehrlich.</p></div>
+  <span class="url">yellowbluetech.de/leistungen</span>
+</div>
+<footer>
+  <span>Kostenlose IT-Werkzeuge und mehr Erklärungen: yellowbluetech.de · Instagram @yellowbluetech.de</span>
+  <span>Stand: Dezember 2026 · Allgemeine Hinweise, keine Rechts- oder Steuerberatung</span>
+</footer>
+</body>
+</html>
