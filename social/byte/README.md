@@ -14,3 +14,6 @@ Wiederverwendbare Byte-Motive (PNG mit transparentem Hintergrund, erzeugt mit Ma
 | byte-zeigt-pfote-erhoben.png | stehend auf den Hinterbeinen, Vorderpfote erhoben, zeigt nach links oben | fröhlich, Mund offen | keine (Hintergrund lokal mit rembg entfernt, Magnific-Tageslimit) | 2026-12-27 |
 | byte-tippt-laptop.png | sitzend, tippt mit beiden Vorderpfoten auf silbernem Laptop | konzentriert, zufrieden lächelnd | silberner Laptop, Bildschirm vom Betrachter weg (Hintergrund lokal mit rembg entfernt) | 2026-12-27 |
 | byte-lupe-formular.png | sitzend, hält Lupe und ein Blatt Papier | misstrauisch, Augen zusammengekniffen | Lupe, Formular mit grauen Zeilen ohne Text (Hintergrund lokal mit rembg entfernt) | 2026-12-27 |
+| byte-handy-display-zu-sich.png | sitzend, frontal, hält Smartphone mit beiden Vorderpfoten, Display zu sich | neugierig bis besorgt, große Augen | graues Smartphone, Betrachter sieht nur die Rückseite (Hintergrund mit Magnific entfernt) | 2026-12-30 |
+| byte-schluessel-im-maul.png | sitzend, frontal, beide Vorderbeine am Boden | zwinkernd | großer goldener Schlüssel im Maul (Hintergrund lokal mit rembg entfernt) | 2026-12-30 |
+| byte-tresor-daneben.png | sitzend, frontal, beide Vorderbeine am Boden | skeptisch, Blick zur Seite | kleiner grauer Stahltresor rechts neben ihm (Hintergrund lokal mit rembg entfernt) | 2026-12-30 |
