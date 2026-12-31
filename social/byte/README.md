@@ -17,3 +17,6 @@ Wiederverwendbare Byte-Motive (PNG mit transparentem Hintergrund, erzeugt mit Ma
 | byte-handy-display-zu-sich.png | sitzend, frontal, hält Smartphone mit beiden Vorderpfoten, Display zu sich | neugierig bis besorgt, große Augen | graues Smartphone, Betrachter sieht nur die Rückseite (Hintergrund mit Magnific entfernt) | 2026-12-30 |
 | byte-schluessel-im-maul.png | sitzend, frontal, beide Vorderbeine am Boden | zwinkernd | großer goldener Schlüssel im Maul (Hintergrund lokal mit rembg entfernt) | 2026-12-30 |
 | byte-tresor-daneben.png | sitzend, frontal, beide Vorderbeine am Boden | skeptisch, Blick zur Seite | kleiner grauer Stahltresor rechts neben ihm (Hintergrund lokal mit rembg entfernt) | 2026-12-30 |
+| byte-partyhut-wartet.png | sitzend, frontal, beide Vorderbeine am Boden | wartend, Blick nach oben | goldener Partyhut, für Silvester oder Geburtstag (Hintergrund lokal mit rembg entfernt) | 2026-12-31 |
+| byte-partyhut-besorgt.png | sitzend, frontal, beide Vorderbeine am Boden | besorgt, große Augen | goldener Partyhut (Hintergrund lokal mit rembg entfernt) | 2026-12-31 |
+| byte-partyhut-jubelnd.png | springend, beide Vorderpfoten hoch | jubelnd, Augen zu, Zunge raus | goldener Partyhut, bunte Luftschlangen (Hintergrund lokal mit rembg entfernt) | 2026-12-31 |
